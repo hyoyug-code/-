@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Table Mate - K-Food Social Dining for Solo Travelers</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- FontAwesome Icons for beautiful visual cues -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Decorative Glowing Blobs -->
+  <div class="glow-bg">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="nav-container">
+      <div class="logo" id="nav-logo">
+        <i class="fa-solid fa-utensils logo-icon"></i>
+        <span>TABLE<span class="highlight">MATE</span></span>
+      </div>
+      <nav>
+        <button class="nav-link active" data-screen="landing">Home</button>
+        <button class="nav-link" data-screen="matching-form">Find Table</button>
+        <button class="nav-link" data-screen="guide-center">K-Food Guide</button>
+        <button class="nav-link" data-screen="profile-dashboard">
+          <i class="fa-regular fa-user"></i> <span id="nav-profile-name">Alex</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Container (SPA screens) -->
+  <main class="app-container">
+
+    <!-- SCREEN 1: LANDING SCREEN -->
+    <section id="screen-landing" class="app-screen active">
+      <div class="hero-section">
+        <div class="badge-container animate-fade-in">
+          <span class="badge"><i class="fa-solid fa-shield-halved"></i> No-Dating Safety Policy 100% Guaranteed</span>
+        </div>
+        <h1 class="hero-title animate-slide-up">
+          Don't Miss K-BBQ Because <span class="gradient-text">You're Alone</span>
+        </h1>
+        <p class="hero-subtitle animate-slide-up">
+          Meet verified travelers & locals in Korea. Share 2+ portion dishes like Samgyeopsal, Dakgalbi, and Gamjatang. Pay effortlessly using global cards with 1/N automated settlement.
+        </p>
+        <div class="hero-actions animate-slide-up">
+          <button class="btn btn-primary btn-lg" id="btn-start-matching">
+            Find Table Mates Now <i class="fa-solid fa-arrow-right"></i>
+          </button>
+          <button class="btn btn-secondary btn-lg" id="btn-view-safety">
+            <i class="fa-solid fa-circle-info"></i> How We Ensure Safety
+          </button>
+        </div>
+      </div>
+
+      <!-- Trust Factors Grid -->
+      <div class="trust-grid">
+        <div class="trust-card">
+          <i class="fa-solid fa-ban trust-icon safety"></i>
+          <h3>Strict No-Dating Policy</h3>
+          <p>Strictly dining and food-centric socialization. Report dating approaches and get immediate permanent bans.</p>
+        </div>
+        <div class="trust-card">
+          <i class="fa-solid fa-credit-card trust-icon payment"></i>
+          <h3>Global Card & 1/N Split</h3>
+          <p>No Korean phone auth or bank transfers. Pay with Visa/MC/PayPal. Split bills automatically before dining.</p>
+        </div>
+        <div class="trust-card">
+          <i class="fa-solid fa-star trust-icon manners"></i>
+          <h3>Manners Index System</h3>
+          <p>Every member has a dining manners score based on previous meals. Eat with verified respectful partners.</p>
+        </div>
+      </div>
+
+      <!-- Interactive User Journey Map (사용자 여정 지도) -->
+      <div class="section-container">
+        <h2 class="section-title">Interactive Diner Journey Map</h2>
+        <p class="section-desc">See how solo travelers overcome K-BBQ limits and dining anxieties with Table Mate.</p>
+        
+        <div class="journey-map-widget glass-panel">
+          <div class="journey-timeline">
+            <div class="journey-step-node active" data-journey-step="0">
+              <span class="step-num">1</span>
+              <span class="step-label">1. 탐색 및 선택</span>
+            </div>
+            <div class="journey-line"></div>
+            <div class="journey-step-node" data-journey-step="1">
+              <span class="step-num">2</span>
+              <span class="step-label">2. 밥파티 참여</span>
+            </div>
+            <div class="journey-line"></div>
+            <div class="journey-step-node" data-journey-step="2">
+              <span class="step-num">3</span>
+              <span class="step-label">3. 식당 방문/식사</span>
+            </div>
+            <div class="journey-line"></div>
+            <div class="journey-step-node" data-journey-step="3">
+              <span class="step-num">4</span>
+              <span class="step-label">4. 깔끔한 정산</span>
+            </div>
+          </div>
+
+          <div class="journey-details" id="journey-details-box">
+            <div class="journey-details-layout">
+              <div class="journey-details-info">
+                <span class="persona-tag"><i class="fa-solid fa-user-astronaut"></i> Persona: 20s Solo Traveler in Korea</span>
+                <h3 id="journey-step-title">1. 탐색 및 선택 (Explore & Select)</h3>
+                
+                <div class="journey-bubble">
+                  <div class="thought-bubble-header">
+                    <span class="bubble-speaker">Alex (USA)</span>
+                    <span class="bubble-emotion">Anxious / Hungry <i class="fa-regular fa-face-frown"></i></span>
+                  </div>
+                  <p id="journey-persona-thought">"삼겹살 1인분은 안 팔던데.. 같이 먹을 사람 없을까?" (K-BBQ restaurants require minimum 2 portions. I can't enter alone. How can I find local food buddies?)</p>
+                </div>
+                
+                <div class="journey-solution">
+                  <i class="fa-solid fa-wand-magic-sparkles solution-icon"></i>
+                  <div>
+                    <strong>Table Mate Solution:</strong>
+                    <span id="journey-solution-text">Open local map lists live location-based food-centric rooms looking for dining mates right now.</span>
+                  </div>
+                </div>
+              </div>
+              <div class="journey-details-visual" id="journey-visual-bg" style="background-image: linear-gradient(to bottom, rgba(8, 12, 20, 0.2), rgba(8, 12, 20, 0.9)), url('assets/samgyeopsal.png');">
+                <div class="visual-badge">Live Matching</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Food-centric Dining Rooms (메뉴 기반 번개 매칭) -->
+      <div class="section-container">
+        <div class="rooms-header-actions">
+          <div>
+            <h2 class="section-title text-left">Live Dining Tables</h2>
+            <p class="section-desc text-left">Browse active tables seeking mates. Bypasses profiling: menu is the priority!</p>
+          </div>
+          <div class="rooms-filter-container">
+            <button class="filter-btn active" data-filter="all">All Tables</button>
+            <button class="filter-btn" data-filter="Samgyeopsal">🥓 BBQ</button>
+            <button class="filter-btn" data-filter="Gamjatang">🥘 Stew</button>
+            <button class="filter-btn" data-filter="Dakgalbi">🐔 Chicken</button>
+          </div>
+        </div>
+        
+        <div class="rooms-grid" id="rooms-grid-container">
+          <!-- Dynamically populated in main.js -->
+        </div>
+        
+        <div class="viral-note-card glass-panel">
+          <div class="viral-left">
+            <i class="fa-solid fa-bolt viral-icon"></i>
+            <div>
+              <h4>Go Viral! The Solo K-Food Hack App</h4>
+              <p>Foreign vloggers & TikTokers are sharing Table Mate as the *\"Secret way to eat K-BBQ alone\"*. Show your matched QR pass, grill pork belly, and share your dining experience.</p>
+            </div>
+          </div>
+          <div class="viral-right">
+            <span class="viral-badge-tag"><i class="fa-brands fa-tiktok"></i> #KFoodHack</span>
+            <span class="viral-badge-tag"><i class="fa-brands fa-youtube"></i> #TravelKorea</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hotspots Section -->
+      <div class="section-container">
+        <h2 class="section-title">Trending Hotspots in Seoul</h2>
+        <p class="section-desc">Select a location to see who is planning a dinner tonight.</p>
+        <div class="hotspots-grid">
+          <div class="hotspot-card" data-location="Hongdae">
+            <div class="hotspot-image hongdae-bg">
+              <div class="overlay"></div>
+              <div class="hotspot-badge">14 Mates Active</div>
+            </div>
+            <div class="hotspot-content">
+              <h3>Hongdae / Sinchon</h3>
+              <p>Youth culture, nightlife, and amazing BBQ streets.</p>
+              <button class="btn-text">Select Destination <i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+          </div>
+          <div class="hotspot-card" data-location="Myeongdong">
+            <div class="hotspot-image myeongdong-bg">
+              <div class="overlay"></div>
+              <div class="hotspot-badge">9 Mates Active</div>
+            </div>
+            <div class="hotspot-content">
+              <h3>Myeongdong / Euljiro</h3>
+              <p>Shopping hub with famous traditional markets and hot pots.</p>
+              <button class="btn-text">Select Destination <i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+          </div>
+          <div class="hotspot-card" data-location="Gangnam">
+            <div class="hotspot-image gangnam-bg">
+              <div class="overlay"></div>
+              <div class="hotspot-badge">18 Mates Active</div>
+            </div>
+            <div class="hotspot-content">
+              <h3>Gangnam / Sinsa</h3>
+              <p>Trendy eateries, premium pork cuts, and modern Korean bistros.</p>
+              <button class="btn-text">Select Destination <i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- K-Food Showcase -->
+      <div class="section-container">
+        <h2 class="section-title">Must-Try Sharing Dishes</h2>
+        <p class="section-desc">These delicious dishes require a minimum of 2 portions. Select one to match!</p>
+        <div class="food-grid">
+          <div class="food-card" data-food="Samgyeopsal">
+            <div class="food-img samgyeopsal-img"></div>
+            <div class="food-info">
+              <span class="food-tag">BBQ</span>
+              <h3>Samgyeopsal (Pork Belly)</h3>
+              <p>Grilled pork belly grilled at the table, wrapped in lettuce with ssamjang sauce.</p>
+              <div class="food-footer">
+                <span class="price-est">Est. ₩15,000 / person</span>
+                <span class="match-now">Select <i class="fa-solid fa-plus"></i></span>
+              </div>
+            </div>
+          </div>
+          <div class="food-card" data-food="Dakgalbi">
+            <div class="food-img dakgalbi-img"></div>
+            <div class="food-info">
+              <span class="food-tag">Spicy Chicken</span>
+              <h3>Dakgalbi (Spicy Grilled Chicken)</h3>
+              <p>Stir-fried marinated diced chicken in a gochujang sauce with cabbage and rice cakes.</p>
+              <div class="food-footer">
+                <span class="price-est">Est. ₩13,000 / person</span>
+                <span class="match-now">Select <i class="fa-solid fa-plus"></i></span>
+              </div>
+            </div>
+          </div>
+          <div class="food-card" data-food="Gamjatang">
+            <div class="food-img gamjatang-img"></div>
+            <div class="food-info">
+              <span class="food-tag">Hot Soup</span>
+              <h3>Gamjatang (Pork Spine Soup)</h3>
+              <p>Rich, spicy stew with pork spine, potatoes, green onion, and wild sesame seeds.</p>
+              <div class="food-footer">
+                <span class="price-est">Est. ₩14,000 / person</span>
+                <span class="match-now">Select <i class="fa-solid fa-plus"></i></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 2: MATCHING PREFERENCE FORM -->
+    <section id="screen-matching-form" class="app-screen">
+      <div class="form-container glass-panel">
+        <div class="form-header">
+          <h2>Create Your Dining Profile</h2>
+          <p>Tell us your preferences to find the perfect table mates tonight.</p>
+        </div>
+
+        <div class="form-progress">
+          <div class="progress-step active" data-step="1">1. Food & Place</div>
+          <div class="progress-step" data-step="2">2. Language & Group</div>
+          <div class="progress-step" data-step="3">3. Safety Pledge</div>
+        </div>
+
+        <!-- Form Step 1 -->
+        <div class="form-step-content active" id="step-1-content">
+          <div class="form-group">
+            <label class="form-label">Where do you want to eat?</label>
+            <div class="custom-select-grid">
+              <div class="option-card location-opt" data-value="Hongdae">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Hongdae</span>
+              </div>
+              <div class="option-card location-opt" data-value="Myeongdong">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Myeongdong</span>
+              </div>
+              <div class="option-card location-opt" data-value="Gangnam">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Gangnam</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">What sharing food is your target?</label>
+            <div class="custom-select-grid">
+              <div class="option-card food-opt" data-value="Samgyeopsal">
+                <i class="fa-solid fa-fire-burner"></i>
+                <span>Samgyeopsal</span>
+              </div>
+              <div class="option-card food-opt" data-value="Dakgalbi">
+                <i class="fa-solid fa-bowl-food"></i>
+                <span>Dakgalbi</span>
+              </div>
+              <div class="option-card food-opt" data-value="Gamjatang">
+                <i class="fa-solid fa-soup"></i>
+                <span>Gamjatang</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="select-time">What time are you looking for?</label>
+            <select id="select-time" class="form-input">
+              <option value="18:30">6:30 PM (Dinner)</option>
+              <option value="19:30" selected>7:30 PM (Prime BBQ Time)</option>
+              <option value="20:30">8:30 PM (Late Dinner)</option>
+            </select>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-secondary" onclick="app.changeScreen('landing')">Cancel</button>
+            <button class="btn btn-primary" id="btn-next-1">Next Step <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <!-- Form Step 2 -->
+        <div class="form-step-content" id="step-2-content">
+          <div class="form-group">
+            <label class="form-label">Your Preferred Spoken Languages</label>
+            <div class="checkbox-grid">
+              <label class="checkbox-container">
+                <input type="checkbox" name="languages" value="English" checked>
+                <span class="checkmark"></span> English
+              </label>
+              <label class="checkbox-container">
+                <input type="checkbox" name="languages" value="Korean">
+                <span class="checkmark"></span> Korean
+              </label>
+              <label class="checkbox-container">
+                <input type="checkbox" name="languages" value="Japanese">
+                <span class="checkmark"></span> Japanese
+              </label>
+              <label class="checkbox-container">
+                <input type="checkbox" name="languages" value="Chinese">
+                <span class="checkmark"></span> Chinese
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Preferred Group Gender Composition</label>
+            <div class="radio-group">
+              <label class="radio-container">
+                <input type="radio" name="gender-pref" value="mixed" checked>
+                <span class="radiomark"></span> Mixed (Everyone welcome)
+              </label>
+              <label class="radio-container">
+                <input type="radio" name="gender-pref" value="same">
+                <span class="radiomark"></span> Same Gender Only
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Group Size Preference</label>
+            <div class="radio-group">
+              <label class="radio-container">
+                <input type="radio" name="size-pref" value="3-4" checked>
+                <span class="radiomark"></span> Cozy Table (3-4 Mates)
+              </label>
+              <label class="radio-container">
+                <input type="radio" name="size-pref" value="5-6">
+                <span class="radiomark"></span> Party Table (5-6 Mates)
+              </label>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-secondary" id="btn-prev-2"><i class="fa-solid fa-arrow-left"></i> Back</button>
+            <button class="btn btn-primary" id="btn-next-2">Next Step <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <!-- Form Step 3 -->
+        <div class="form-step-content" id="step-3-content">
+          <div class="safety-pledge-box">
+            <h3><i class="fa-solid fa-shield-halved safety-icon"></i> Table Mate Safety & Manners Pledge</h3>
+            <p>To join dining tables, you must agree to our safety guidelines. Failure to do so will result in an immediate profile ban.</p>
+            
+            <div class="pledge-list">
+              <label class="pledge-item">
+                <input type="checkbox" id="pledge-no-dating" class="pledge-cb">
+                <div class="pledge-text">
+                  <strong>Strict No-Dating Policy (연애 목적 차단)</strong>
+                  <span>I agree that Table Mate is exclusively for food sharing and cultural networking. Romance-oriented solicitation, flirting, or pickup artist behavior is strictly banned. Violations trigger lifetime device bans.</span>
+                </div>
+              </label>
+
+              <label class="pledge-item">
+                <input type="checkbox" id="pledge-manners" class="pledge-cb">
+                <div class="pledge-text">
+                  <strong>Han-Sang Table Etiquette (한 상 매너 규칙)</strong>
+                  <span>I pledge to follow Korean table sharing etiquette: 1) **찌개에 개인 숟가락 바로 넣지 않기** (Use sharing ladles for communal stews; no double-dipping); 2) **덜어 먹기 젓가락/집게 사용** (Use provided serving chopsticks/tongs for shared meats).</span>
+                </div>
+              </label>
+
+              <label class="pledge-item">
+                <input type="checkbox" id="pledge-payment" class="pledge-cb">
+                <div class="pledge-text">
+                  <strong>Automatic 1/N Pre-Payment (자동 더치페이 정산)</strong>
+                  <span>I agree to split and pre-pay my 1/N share of the base food menu deposit via global cards (Visa/Mastercard/PayPal). Drinks or extra orders on-site are split later.</span>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Social Account Hookup (For Verification Score) -->
+          <div class="form-group social-verification">
+            <label class="form-label">Verify Identity with Social Account</label>
+            <p class="input-desc">We require SNS login to confirm real profiles, boosting safety against anonymous fraud.</p>
+            <div class="social-btn-container">
+              <button type="button" class="btn-social google" id="btn-verify-google">
+                <i class="fa-brands fa-google"></i> Google Verify
+              </button>
+              <button type="button" class="btn-social apple" id="btn-verify-apple">
+                <i class="fa-brands fa-apple"></i> Apple Verify
+              </button>
+            </div>
+            <div class="verification-status-badge success-badge hidden" id="verification-status">
+              <i class="fa-solid fa-circle-check"></i> Connected as <strong id="verified-email">alex.traveler@gmail.com</strong>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-secondary" id="btn-prev-3"><i class="fa-solid fa-arrow-left"></i> Back</button>
+            <button class="btn btn-primary" id="btn-submit-matching" disabled>Find Table Mates <i class="fa-solid fa-magnifying-glass"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 3: MATCHING ANIMATION & PROCESS -->
+    <section id="screen-matching-loading" class="app-screen">
+      <div class="loading-panel glass-panel text-center">
+        <div class="radar-container">
+          <div class="radar-circle"></div>
+          <div class="radar-circle circle-2"></div>
+          <div class="radar-circle circle-3"></div>
+          <i class="fa-solid fa-utensils radar-center-icon"></i>
+        </div>
+
+        <h2 class="loading-title">Matching with Table Mates...</h2>
+        <div class="match-location-badge">
+          <span id="match-load-location">Hongdae</span> &bull; <span id="match-load-food">Samgyeopsal</span>
+        </div>
+
+        <div class="matching-logs-container" id="matching-logs-container">
+          <!-- Dynamic logs -->
+        </div>
+
+        <!-- Matches Preview (gradually pops in) -->
+        <div class="matches-preview-grid" id="matches-preview-grid">
+          <!-- Dynamically populated in main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 4: PRE-SETTLEMENT CHECKOUT -->
+    <section id="screen-checkout" class="app-screen">
+      <div class="checkout-grid-container">
+        
+        <!-- Left: Match Details & Billing -->
+        <div class="checkout-card glass-panel animate-fade-in">
+          <h2>Table Booking Confirmed!</h2>
+          <p class="subtitle">A table is found! Pay your pre-settled split to secure the booking.</p>
+
+          <div class="matched-summary-box">
+            <div class="summary-item">
+              <span class="label">Destination</span>
+              <strong id="chk-restaurant-name">Gogigo Premium BBQ</strong>
+            </div>
+            <div class="summary-item">
+              <span class="label">Location</span>
+              <span id="chk-restaurant-loc">Hongdae, Seoul</span>
+            </div>
+            <div class="summary-item">
+              <span class="label">Matched Mates</span>
+              <div class="mini-avatar-list" id="chk-mates-list">
+                <!-- Dynamically populated -->
+              </div>
+            </div>
+          </div>
+
+          <h3 class="bill-title">1/N Pre-Payment Breakdown</h3>
+          <div class="bill-breakdown">
+            <div class="bill-row">
+              <span id="chk-item-name">Samgyeopsal Base Set (4 Portions)</span>
+              <span id="chk-item-price">₩64,000</span>
+            </div>
+            <div class="bill-row">
+              <span>Table Mate Booking & Language Matching Fee</span>
+              <span>₩8,000</span>
+            </div>
+            <div class="bill-row divider">
+              <span>Subtotal</span>
+              <span id="chk-total-price">₩72,000</span>
+            </div>
+            <div class="bill-row split-row">
+              <span>Split by <strong id="chk-split-count">4 People</strong></span>
+              <span class="primary-text" id="chk-split-price">₩18,000 / person</span>
+            </div>
+          </div>
+
+          <div class="bill-amount-final">
+            <span>Amount to Charge</span>
+            <span class="final-price" id="chk-final-price">$13.50 <small>(₩18,000)</small></span>
+          </div>
+
+          <div class="exchange-notice">
+            <i class="fa-solid fa-circle-info"></i> Charged in USD equivalent using direct global exchange rate. Local tax & service included.
+          </div>
+        </div>
+
+        <!-- Right: Global Payment Method (No Korean phone auth) -->
+        <div class="payment-card glass-panel animate-fade-in">
+          <h3>Secure Pre-Payment</h3>
+          <p class="subtitle">Global cards & digital wallets supported. No local Korean ID verification needed.</p>
+
+          <div class="payment-selector">
+            <div class="pay-method-opt active" data-method="card">
+              <i class="fa-solid fa-credit-card"></i>
+              <span>Credit Card</span>
+            </div>
+            <div class="pay-method-opt" data-method="paypal">
+              <i class="fa-brands fa-paypal"></i>
+              <span>PayPal</span>
+            </div>
+            <div class="pay-method-opt" data-method="apple">
+              <i class="fa-brands fa-apple-pay"></i>
+              <span>Apple Pay</span>
+            </div>
+          </div>
+
+          <form id="payment-form">
+            <!-- Credit Card Details Form -->
+            <div id="card-fields">
+              <div class="form-group">
+                <label class="form-label" for="card-number">Card Number</label>
+                <div class="input-with-icon">
+                  <i class="fa-solid fa-credit-card input-inner-icon"></i>
+                  <input type="text" id="card-number" class="form-input" placeholder="4111 2222 3333 4444" value="4111 2222 3333 4444">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group col">
+                  <label class="form-label" for="card-expiry">Expiry Date</label>
+                  <input type="text" id="card-expiry" class="form-input" placeholder="MM/YY" value="12/28">
+                </div>
+                <div class="form-group col">
+                  <label class="form-label" for="card-cvc">CVC</label>
+                  <input type="password" id="card-cvc" class="form-input" placeholder="123" value="123">
+                </div>
+              </div>
+            </div>
+
+            <!-- PayPal Mock text -->
+            <div id="paypal-fields" class="payment-fields-mock hidden">
+              <p>You will be redirected to PayPal sandbox to complete the transfer securely.</p>
+              <div class="paypal-badge"><i class="fa-brands fa-paypal"></i> paypal-account: alex.traveler@gmail.com</div>
+            </div>
+
+            <!-- Apple Pay Mock text -->
+            <div id="apple-fields" class="payment-fields-mock hidden">
+              <p>Complete payment with your default Apple Pay card verified via FaceID or Passcode.</p>
+              <div class="apple-pay-btn"><i class="fa-brands fa-apple-pay"></i> Pay with Apple Pay</div>
+            </div>
+
+            <!-- No-Dating Warning Checkbox -->
+            <div class="form-group safety-checkbox-container">
+              <label class="checkbox-container text-sm">
+                <input type="checkbox" id="chk-confirm-nodating" checked>
+                <span class="checkmark"></span> I reaffirm that Table Mate has a <strong>Strict No-Dating Policy</strong>. I understand any attempts to ask matched table mates for romantic interactions will result in an immediate lifetime ban.
+              </label>
+            </div>
+
+            <button type="button" class="btn btn-primary btn-block btn-lg" id="btn-confirm-payment">
+              Pay Split & Secure Table <i class="fa-solid fa-lock"></i>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SCREEN 5: CONFIRMED DINING TICKET / QR CODE / CHAT / FOOD GUIDE -->
+    <section id="screen-ticket-center" class="app-screen">
+      <div class="ticket-header-actions">
+        <h2>Your Dining Pass</h2>
+        <span class="status-indicator-confirmed"><i class="fa-solid fa-circle-check"></i> Booking Confirmed</span>
+      </div>
+
+      <div class="ticket-grid-container">
+        
+        <!-- COLUMN 1: BOARDING PASS & MAP -->
+        <div class="ticket-col-main">
+          
+          <!-- Boarding Pass styling -->
+          <div class="boarding-pass">
+            <div class="pass-header">
+              <div class="logo-sub">
+                <i class="fa-solid fa-utensils"></i> Table Mate
+              </div>
+              <div class="pass-title">BOARDING PASS</div>
+            </div>
+            
+            <div class="pass-body">
+              <div class="pass-row">
+                <div class="pass-col">
+                  <span class="label">PASSENGER / MATES</span>
+                  <strong id="ticket-user-name">Alex (Me) + 3 Mates</strong>
+                </div>
+                <div class="pass-col align-right">
+                  <span class="label">FOOD DESTINATION</span>
+                  <strong id="ticket-food-name">Samgyeopsal BBQ</strong>
+                </div>
+              </div>
+
+              <div class="pass-row">
+                <div class="pass-col">
+                  <span class="label">RESTAURANT</span>
+                  <strong id="ticket-restaurant-name">Gogigo Premium BBQ</strong>
+                </div>
+                <div class="pass-col align-right">
+                  <span class="label">STATION AREA</span>
+                  <strong id="ticket-area-name">Hongdae Exit 9</strong>
+                </div>
+              </div>
+
+              <div class="pass-row">
+                <div class="pass-col">
+                  <span class="label">MEETING TIME</span>
+                  <span class="pass-highlight" id="ticket-time-val">19:30 Tonight</span>
+                </div>
+                <div class="pass-col align-right">
+                  <span class="label">TABLE NO</span>
+                  <span class="pass-highlight" id="ticket-table-no">MATE-B4</span>
+                </div>
+              </div>
+
+              <div class="pass-divider">
+                <span class="tear-dot left"></span>
+                <span class="tear-line"></span>
+                <span class="tear-dot right"></span>
+              </div>
+
+              <div class="pass-footer">
+                <div class="qr-explanation">
+                  <i class="fa-solid fa-qrcode"></i>
+                  <p>Show this QR code to the restaurant host on arrival. They will guide you to your Table and serve the pre-paid base set.</p>
+                </div>
+                <div class="qr-container">
+                  <div class="qr-mock" id="ticket-qr-code">
+                    <div class="qr-block-pattern"></div>
+                    <div class="qr-logo"><i class="fa-solid fa-utensils"></i></div>
+                  </div>
+                  <span class="qr-serial" id="ticket-serial-val">TM-992-HONGDAE</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dynamic Directions & Address Map Card -->
+          <div class="glass-panel map-card">
+            <h3><i class="fa-solid fa-compass"></i> Directions to Restaurant</h3>
+            <p class="address-text"><i class="fa-solid fa-map-pin"></i> <strong>Address:</strong> <span id="ticket-address-text">12 Wausan-ro 21-gil, Mapo-gu, Seoul</span></p>
+            <div class="mock-map">
+              <div class="map-grid-overlay"></div>
+              <div class="map-marker"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="map-label" id="map-restaurant-label">Gogigo Hongdae</div>
+              <div class="map-walk" id="map-walk-label"><i class="fa-solid fa-person-walking"></i> 5 min walk from Exit 9</div>
+            </div>
+            <button class="btn btn-secondary btn-block" id="btn-copy-address">
+              <i class="fa-regular fa-copy"></i> Copy Address for KakaoMap / Naver Map
+            </button>
+          </div>
+
+          <!-- Multilingual K-Food Dining Guide Card (CAROUSEL!) -->
+          <div class="glass-panel guide-carousel-card">
+            <div class="card-header-with-actions">
+              <h3><i class="fa-solid fa-book-open"></i> K-Food Dining Guide</h3>
+              <div class="carousel-indicators-custom" id="carousel-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+              </div>
+            </div>
+            
+            <div class="guide-carousel" id="guide-carousel">
+              
+              <!-- SLIDE 1 -->
+              <div class="guide-slide active" id="slide-0">
+                <div class="guide-slide-layout">
+                  <div class="guide-slide-img" style="background-image: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.8)), url('assets/samgyeopsal.png');"></div>
+                  <div class="guide-slide-info">
+                    <h4 id="guide-slide-title">Samgyeopsal BBQ Guide</h4>
+                    <ul class="guide-tips" id="guide-slide-tips">
+                      <li><span class="step-num">1</span> Let the grill get hot before laying down pork belly strips.</li>
+                      <li><span class="step-num">2</span> Flip the pork only once or twice to lock in the meat juices.</li>
+                      <li><span class="step-num">3</span> <strong>The Ssam Rule:</strong> Take lettuce, add garlic, grilled meat, ssamjang, fold it, and eat in ONE BITE. Never bite it in half!</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SLIDE 2 -->
+              <div class="guide-slide" id="slide-1">
+                <div class="guide-slide-layout">
+                  <div class="guide-slide-img" style="background-image: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.8)), url('assets/dakgalbi.png');"></div>
+                  <div class="guide-slide-info">
+                    <h4>Sharing Table Etiquette</h4>
+                    <ul class="guide-tips">
+                      <li><span class="step-num">1</span> <strong>Use Service Tongs:</strong> When moving meats to/from the grill, use provided tongs rather than your personal chopsticks.</li>
+                      <li><span class="step-num">2</span> <strong>Sharing Stew:</strong> Spoon the communal Kimchi Jjigae or soup into your individual small bowl (Apjeopsi).</li>
+                      <li><span class="step-num">3</span> <strong>Table Manners Index:</strong> Keep the conversation positive. Discuss food, travels, and local culture.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SLIDE 3 -->
+              <div class="guide-slide" id="slide-2">
+                <div class="guide-slide-layout">
+                  <div class="guide-slide-img" style="background-image: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.8)), url('assets/gamjatang.png');"></div>
+                  <div class="guide-slide-info">
+                    <h4>Korean Drinking Rules</h4>
+                    <ul class="guide-tips">
+                      <li><span class="step-num">1</span> <strong>Two-Hand Rule:</strong> Pour drinks for others using two hands. Receive drinks with two hands.</li>
+                      <li><span class="step-num">2</span> <strong>Turn Away:</strong> When taking a shot of Soju with people older/senior, turn your head slightly away.</li>
+                      <li><span class="step-num">3</span> <strong>Never Empty:</strong> Keep an eye on mates' glasses. Fill them when they become empty, but don't fill your own!</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="carousel-navigation">
+              <button class="btn-carousel-nav" id="btn-prev-slide"><i class="fa-solid fa-chevron-left"></i> Previous</button>
+              <button class="btn-carousel-nav" id="btn-next-slide">Next <i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- COLUMN 2: REAL-TIME SIMULATED CHAT ROOM & TEAM LIST -->
+        <div class="ticket-col-side">
+          
+          <!-- Matched Mates Panel -->
+          <div class="glass-panel side-panel">
+            <h3>Matched Mates</h3>
+            <div class="mates-detailed-list" id="ticket-mates-detail">
+              <!-- Dynamically populated in main.js -->
+            </div>
+            
+            <div class="safety-reminder-box">
+              <i class="fa-solid fa-ban"></i>
+              <div>
+                <strong>No-Dating Rules Active</strong>
+                <span>Dating requests, flirting, or harassment will lead to an immediate ban. Report button is in the chat.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chat Room Box -->
+          <div class="glass-panel chat-container">
+            <div class="chat-header">
+              <div class="chat-title">
+                <span class="chat-status-pulse"></span>
+                <strong>Table Chat Group</strong>
+              </div>
+              <button class="btn btn-xs btn-outline-danger" id="btn-chat-report">
+                <i class="fa-solid fa-circle-exclamation"></i> Report
+              </button>
+            </div>
+
+            <div class="chat-messages" id="chat-messages-box">
+              <!-- System logs and messages populated in main.js -->
+            </div>
+
+            <form class="chat-input-area" id="chat-form">
+              <input type="text" id="chat-input" placeholder="Type a message..." autocomplete="off">
+              <button type="submit" class="btn btn-primary btn-chat-send">
+                <i class="fa-regular fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SCREEN 6: DEDICATED K-FOOD GUIDE CENTER -->
+    <section id="screen-guide-center" class="app-screen">
+      <div class="section-container">
+        <h2>Korean Food & Culture Academy</h2>
+        <p class="section-desc">Master the art of sharing dining in Korea. Learn the essentials before you sit.</p>
+        
+        <div class="academy-grid">
+          
+          <div class="academy-card glass-panel animate-fade-in">
+            <i class="fa-solid fa-fire academy-icon"></i>
+            <h3>The K-BBQ Protocol</h3>
+            <p>K-BBQ is an interactive sport where someone acts as the grill master. Avoid letting the meat burn, use lettuce wrap configurations, and enjoy the roasted garlic.</p>
+            <div class="shortcut-box">
+              <strong>Pro Tip:</strong> Try grilling the kimchi alongside the pork fat. It creates a caramelized garlic-chili punch that matches perfectly.
+            </div>
+          </div>
+
+          <div class="academy-card glass-panel animate-fade-in">
+            <i class="fa-solid fa-pepper-hot academy-icon"></i>
+            <h3>Gochujang & Ssamjang</h3>
+            <p>Ssamjang (brown thick paste) is a blend of soybean paste (Doenjang) and hot pepper paste (Gochujang) mixed with garlic and sesame oil. It's savory and mild, perfect for grilled meats. Gochujang is sweet and spicy.</p>
+          </div>
+
+          <div class="academy-card glass-panel animate-fade-in">
+            <i class="fa-solid fa-users-viewfinder academy-icon"></i>
+            <h3>Sharing & Stew Culture</h3>
+            <p>K-Food centers on shared pots of stews (Jigae). It is a symbol of close relationships (Jeong). Always scoop your portion into your small personal plate first.</p>
+          </div>
+
+          <div class="academy-card glass-panel animate-fade-in">
+            <i class="fa-solid fa-martini-glass-citrus academy-icon"></i>
+            <h3>Drinking Etiquette (Ju-do)</h3>
+            <p>If dining with alcohol, the oldest or host pours first. Always accept with both hands as a sign of respect. Keep your glass filled by allowing table mates to pour for you.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 7: PROFILE & MANNERS DASHBOARD -->
+    <section id="screen-profile-dashboard" class="app-screen">
+      <div class="profile-layout-grid">
+        
+        <!-- Profile card -->
+        <div class="glass-panel profile-card-main text-center">
+          <div class="profile-avatar-wrapper">
+            <div class="profile-avatar-big">A</div>
+            <div class="badge-vip"><i class="fa-solid fa-shield-halved"></i> Verified</div>
+          </div>
+          <h2>Alex Mercer</h2>
+          <span class="user-handle" id="profile-email-val">alex.traveler@gmail.com</span>
+          
+          <div class="badge-row">
+            <span class="profile-badge">Solo Traveler</span>
+            <span class="profile-badge">English &bull; Japanese</span>
+            <span class="profile-badge status-green">Active Diner</span>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="profile-stats">
+            <div class="stat-box">
+              <span class="stat-val" id="profile-completed-meals">2</span>
+              <span class="stat-lbl">Meals Shared</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-val text-green" id="profile-manners-idx">98.5%</span>
+              <span class="stat-lbl">Manners Index</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-val" id="profile-reports-count">0</span>
+              <span class="stat-lbl">Safety Reports</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- System Details & Safety Panel -->
+        <div class="glass-panel profile-details-panel">
+          <h3>Table Mate Safety Portal</h3>
+          <p class="section-desc">You are verified under our No-Dating Safety Policy. Safe dining environment is our priority.</p>
+
+          <div class="manners-breakdown">
+            <h4>Manners Index Criteria</h4>
+            <p class="text-sm text-gray">Your rating is computed dynamically based on anonymous ratings left by your dining partners post-meal.</p>
+            
+            <div class="metric-row">
+              <div class="metric-label">Punctuality (Arriving on time)</div>
+              <div class="metric-bar-container"><div class="metric-bar" style="width: 100%;"></div></div>
+              <span class="metric-score">Excellent</span>
+            </div>
+            <div class="metric-row">
+              <div class="metric-label">No-Dating/Harassment Clean Record</div>
+              <div class="metric-bar-container"><div class="metric-bar safety-bar" style="width: 100%;"></div></div>
+              <span class="metric-score green">100% Safe</span>
+            </div>
+            <div class="metric-row">
+              <div class="metric-label">Table Etiquette (Sharing neatly)</div>
+              <div class="metric-bar-container"><div class="metric-bar" style="width: 95%;"></div></div>
+              <span class="metric-score">9.5/10</span>
+            </div>
+          </div>
+
+          <div class="safety-actions-box">
+            <h4>Need to Report an Incident?</h4>
+            <p class="text-sm">Did someone violate the No-Dating policy or display abusive behavior during your matched meal? Submit an anonymous review here.</p>
+            <button class="btn btn-outline-danger" id="btn-dashboard-report">
+              <i class="fa-solid fa-circle-exclamation"></i> Simulate Safety Report
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MODAL: Safety & No-Dating Info -->
+  <div class="modal-overlay" id="modal-safety-info">
+    <div class="modal-content glass-panel animate-zoom-in">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-shield-halved text-red"></i> Safety & No-Dating Policy</h3>
+        <button class="btn-close-modal" id="btn-close-safety-modal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body">
+        <h4>1. 100% Dating & Hookup Prohibition</h4>
+        <p>Table Mate is strictly a food-centric community. Our matching system is optimized purely for menu options, locations, and spoken languages. Romantic, flirtatious, or dating approaches are strictly forbidden. This protects solo travelers from unwanted advancements.</p>
+        
+        <h4>2. Permanent Ban System (Three Strikes is too many, we do One)</h4>
+        <p>If you experience any form of romantic solicitation, dating advances, or disrespectful behaviors, press the "Report" button in your active chat or dashboard. Reported users undergo instant human log audit. Any verified dating approaches result in an immediate <strong>lifetime account suspension</strong> linked to their verified SNS credentials.</p>
+
+        <h4>3. Real Identity Check</h4>
+        <p>All members verify their accounts via third-party SNS logins (Google, Apple) to create an identifiable log, deterring anonymous trolls or bad actors from registering multiple accounts.</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-primary" id="btn-agree-close-modal">I Understand and Agree</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Report User Simulator -->
+  <div class="modal-overlay" id="modal-report-user">
+    <div class="modal-content glass-panel animate-zoom-in">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-circle-exclamation text-red"></i> File Safety Report</h3>
+        <button class="btn-close-modal" id="btn-close-report-modal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body">
+        <p class="intro">Submit an anonymous report to the Table Mate admin panel. We review reports within 15 minutes.</p>
+        
+        <div class="form-group">
+          <label class="form-label" for="report-select-user">Select Diner to Report</label>
+          <select id="report-select-user" class="form-input">
+            <!-- Dynamically filled with current matched mates -->
+            <option value="Yuki">Yuki (Japan)</option>
+            <option value="John">John (USA)</option>
+            <option value="Minho">Minho (Korea - Local)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Type of Incident</label>
+          <div class="radio-group">
+            <label class="radio-container">
+              <input type="radio" name="report-reason" value="dating" checked>
+              <span class="radiomark"></span> Dating/Romantic Solicitation (Asking for ID, flirting)
+            </label>
+            <label class="radio-container">
+              <input type="radio" name="report-reason" value="no-show">
+              <span class="radiomark"></span> No-Show / Late (Arrived over 30 mins late without notice)
+            </label>
+            <label class="radio-container">
+              <input type="radio" name="report-reason" value="etiquette">
+              <span class="radiomark"></span> Disrespectful Food Etiquette / Bad Manners
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="report-details">Provide Details (Required)</label>
+          <textarea id="report-details" class="form-input" rows="4" placeholder="Explain what happened. (e.g. He repeatedly asked for my personal Instagram handle and suggested we go to a club alone after dinner)"></textarea>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" id="btn-cancel-report">Cancel</button>
+        <button class="btn btn-danger" id="btn-submit-report">Submit Critical Incident Report</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification System -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2026 Table Mate. Designed for solo travelers in Korea. No-Dating, Safe & Seamless K-Food Dining.</p>
+    </div>
+  </footer>
+
+  <!-- Application Logic -->
+  <script src="main.js"></script>
+</body>
+</html>
